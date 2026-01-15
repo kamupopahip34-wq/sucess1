@@ -1,0 +1,7 @@
+{
+  "name": "RewardTask Pro",
+  "description": "A comprehensive task-based earning platform with administrative oversight, proof review systems, and secure withdrawal management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
